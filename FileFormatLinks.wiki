@@ -1,0 +1,6 @@
+#summary Links to file format descriptions
+
+= Details =
+
+ * [http://search.cpan.org/~bdfoy/Mac-iTunes/doc/file_format.pod] - Mac::iTunes description
+ * [http://ipodlinux.org/wiki/ITunesDB/iTunesDB_File#Database_Object] iPod DB notes. Same format for podcasts?
