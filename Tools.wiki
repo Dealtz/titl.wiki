@@ -18,7 +18,7 @@ ExportRatings "C:\Users\Joseph\Music\iTunes\iTunes Library.itl"
 
 ==MoveMusic==
 
-Usage: MoveMusic <iTunes library.itl> <source directory> <destination directory>
+Usage: MoveMusic [--use-urls] <iTunes library.itl> <source directory> <destination directory>
 
 Modifies an iTunes library file to reflect a bulk move of music files from one directory to another.
 
@@ -26,6 +26,8 @@ e.g.
 {{{
 MoveMusic "C:\Users\Joseph\Music\iTunes\iTunes Library.itl" E:\mp3s "C:\Users\Joseph\Music\mp3s"
 }}}
+
+The {{--use-urls}} switch will convert tracks' URLs, rather than filenames. The default (filenames) works for me on Windows but a user reported that using URLs worked better for them.
 
 ==ShowAllArtwork==
 
