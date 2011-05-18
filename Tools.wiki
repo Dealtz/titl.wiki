@@ -39,3 +39,10 @@ e.g.
 {{{
 ShowAllArtwork "C:\Users\Joseph\Music\iTunes"
 }}}
+==LibraryAsRdf==
+
+In titl-rdf.
+
+Usage: LibraryAsRdf <iTunes Library.itl> [artwork output directory]
+
+Extracts track details and artwork as RDF with separate image files.
