@@ -3,7 +3,7 @@ Brief information about the provided tools.
 All tools are written in Java, and were tested against iTunes 9.0.3.
 To launch, build a jar then run:
 
-java -cp itunes.jar org.kafsemo.titl.tools._command_
+`java -cp itunes.jar org.kafsemo.titl.tools.`_command_
 
 ## ExportRatings
 
