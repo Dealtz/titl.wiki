@@ -38,16 +38,16 @@ java -cp ./titl-core/target/titl-core-0.3-SNAPSHOT.jar org.kafsemo.titl.art.Extr
 ```
 ### _command_
 
-#### ParseLibrary
+#### ExtractArt
 
-Usage: ParseLibrary <iTunes Library.itl>
+Usage: ExtractArt <itunes_itc_fil.itc2> <output-directory>
 
-To parse the whole library file. Fails as quickly as possibly on unknown structure.
-If parse succeed, saves the unobfuscated contents in a new file in ./decrypted-file.
+To extract image data from an .itc2 file.
+Minimal implementation using notes from [this article](http://www.falsecognate.org/2007/01/deciphering_the_itunes_itc_fil/)
 
 e.g.
 ```
-ParseLibrary "C:\Users\Joseph\Music\iTunes\iTunes Library.itl"
+ExtractArt "/tmp/sample.itc2" "./ExtractedArt"
 ```
 
 ## org.kafsemo.titl.tools
