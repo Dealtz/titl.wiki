@@ -34,7 +34,7 @@ ParseLibrary "C:\Users\Joseph\Music\iTunes\iTunes Library.itl"
 Run `java -cp ./titl-core/target/titl-core-0.3-SNAPSHOT.jar org.kafsemo.titl.art._command_`, for example:
 
 ```
-java -cp ./titl-core/target/titl-core-0.3-SNAPSHOT.jar org.kafsemo.titl.art.ExtractArt "C:\Users\Joseph\Music\iTunes\iTunes Library.itl"
+java -cp ./titl-core/target/titl-core-0.3-SNAPSHOT.jar org.kafsemo.titl.art.ExtractArt "/tmp/sample.itc2" "./ExtractedArt"
 ```
 ### _command_
 
@@ -63,7 +63,7 @@ java -cp ./titl-core/target/titl-core-0.3-SNAPSHOT.jar org.kafsemo.titl.tools.Ma
 
 Usage: ArtworkWebPage <library.itl> <output-directory>
 
-Generate a index.html file in <output-directory> order by Artwork. Make sure that folder `Album Artwork` is in the same folder with <library.itl>.
+Generate a index.html file in <output-directory> order by Artwork. Make sure that folder `Album Artwork` is in the same folder with `<library.itl>`.
 
 e.g.
 ```
